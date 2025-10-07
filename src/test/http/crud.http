@@ -1,0 +1,37 @@
+### GET ALL PASSENGERS
+GET http://localhost:8080/api/v1/passengers
+
+###
+### GET ONE PASSENGER
+GET http://localhost:8080/api/v1/passengers/1
+
+###
+### DELETE ONE PASSENGER
+DELETE http://localhost:8080/api/v1/passengers/3
+
+###
+### CREATE ONE PASSENGER
+POST http://localhost:8080/api/v1/passengers
+Content-Type: application/json
+
+{
+  "firstName": "Ivan",
+  "lastName": "Shevchenko",
+  "passportNumber": "GH901234",
+  "email": "ivan.shev@gmail.com",
+  "phoneNumber": "+380504567890"
+}
+
+###
+### UPDATE ONE PASSENGER
+PUT http://localhost:8080/api/v1/passengers
+Content-Type: application/json
+
+{
+  "id": "2",
+  "firstName": "Dasha",
+  "lastName": "Litvyniuk",
+  "passportNumber": "CD789012",
+  "email": "dasha.updated@gmail.com",
+  "phoneNumber": "+380509999999"
+}
